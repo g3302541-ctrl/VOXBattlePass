@@ -1,0 +1,34 @@
+# VOX Battle Pass — основные настройки
+season:
+  number: 1
+  duration-days: 60
+  # Время оффлайн-сервера учитывается, если сезон не на паузе.
+  default-state: RUNNING
+
+database:
+  file: battlepass.db
+
+levels:
+  max-level: 60
+  xp-per-level: 1000
+  # Необязательные отдельные стоимости перехода с указанного уровня на следующий.
+  # Пример: 10: 1500
+  overrides: {}
+
+premium:
+  price: 99
+  # Не заполняй единицу оплаты догадкой — укажи валюту своего магазина.
+  currency-label: "НЕ НАСТРОЕНО"
+
+tracking:
+  afk-timeout-seconds: 300
+  kill-repeat-cooldown-seconds: 600
+  max-counted-move-distance: 8.0
+  # Материалы кастомной золотой руды добавляются только после выяснения её реального ID.
+  special-gold-ore-materials: []
+
+ui:
+  title: "§0✦ §5VOX §6BATTLE PASS"
+
+messages:
+  prefix: "§5[VOX BP] §r"

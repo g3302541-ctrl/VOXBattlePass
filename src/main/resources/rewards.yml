@@ -1,0 +1,392 @@
+# Точки наград — 30 уровней по исходной таблице.
+tiers:
+  "1":
+    free:
+      id: "free-1"
+      type: "eggs"
+      name: "Яйца"
+      amount: 2
+      icon: "egg"
+    premium:
+      id: "premium-1"
+      type: "eggs"
+      name: "Яйца"
+      amount: 5
+      icon: "egg"
+  "2":
+    free:
+      id: "free-2"
+      type: "kit-case"
+      name: "Kit Case"
+      amount: 1
+      icon: "kit-case"
+    premium:
+      id: "premium-2"
+      type: "kit-case"
+      name: "Kit Case"
+      amount: 2
+      icon: "kit-case"
+  "3":
+    free:
+      id: "free-3"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 2
+      icon: "fan-tickets"
+    premium:
+      id: "premium-3"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 10
+      icon: "fan-tickets"
+  "4":
+    free:
+      id: "free-4"
+      type: "kit-key"
+      name: "Ключ Kit Case"
+      amount: 1
+      icon: "kit-key"
+    premium:
+      id: "premium-4"
+      type: "kit-key"
+      name: "Ключ Kit Case"
+      amount: 3
+      icon: "kit-key"
+  "5":
+    free:
+      id: "free-5"
+      type: "location-kit"
+      name: "Кит локации №1"
+      amount: 1
+      icon: "kit-case"
+    premium:
+      id: "premium-5"
+      type: "location-kit"
+      name: "Кит локации №2"
+      amount: 1
+      icon: "kit-case"
+  "6":
+    free:
+      id: "free-6"
+      type: "fantiki-case"
+      name: "Fantiki Case"
+      amount: 1
+      icon: "fantiki-case"
+    premium:
+      id: "premium-6"
+      type: "fantiki-case"
+      name: "Fantiki Case"
+      amount: 2
+      icon: "fantiki-case"
+  "7":
+    free:
+      id: "free-7"
+      type: "eggs"
+      name: "Яйца"
+      amount: 3
+      icon: "egg"
+    premium:
+      id: "premium-7"
+      type: "eggs"
+      name: "Яйца"
+      amount: 6
+      icon: "egg"
+  "8":
+    free:
+      id: "free-8"
+      type: "kit-key"
+      name: "Ключ Kit Case"
+      amount: 1
+      icon: "kit-key"
+    premium:
+      id: "premium-8"
+      type: "kit-key"
+      name: "Ключ Kit Case"
+      amount: 2
+      icon: "kit-key"
+  "9":
+    free:
+      id: "free-9"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 3
+      icon: "fan-tickets"
+    premium:
+      id: "premium-9"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 10
+      icon: "fan-tickets"
+  "10":
+    free:
+      id: "free-10"
+      type: "kit-case"
+      name: "Kit Case"
+      amount: 1
+      icon: "kit-case"
+    premium:
+      id: "premium-10"
+      type: "kit-case"
+      name: "Kit Case"
+      amount: 2
+      icon: "kit-case"
+  "12":
+    free:
+      id: "free-12"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 4
+      icon: "fan-tickets"
+    premium:
+      id: "premium-12"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 10
+      icon: "fan-tickets"
+  "14":
+    free:
+      id: "free-14"
+      type: "location-kit"
+      name: "Кит локации №3"
+      amount: 1
+      icon: "kit-case"
+    premium:
+      id: "premium-14"
+      type: "location-kit"
+      name: "Кит локации №4"
+      amount: 1
+      icon: "kit-case"
+  "16":
+    free:
+      id: "free-16"
+      type: "kit-case"
+      name: "Kit Case"
+      amount: 1
+      icon: "kit-case"
+    premium:
+      id: "premium-16"
+      type: "kit-case"
+      name: "Kit Case"
+      amount: 2
+      icon: "kit-case"
+  "18":
+    free:
+      id: "free-18"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 5
+      icon: "fan-tickets"
+    premium:
+      id: "premium-18"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 15
+      icon: "fan-tickets"
+  "20":
+    free:
+      id: "free-20"
+      type: "fantiki-case"
+      name: "Fantiki Case"
+      amount: 1
+      icon: "fantiki-case"
+    premium:
+      id: "premium-20"
+      type: "fantiki-case"
+      name: "Fantiki Case"
+      amount: 2
+      icon: "fantiki-case"
+  "22":
+    free:
+      id: "free-22"
+      type: "location-kit"
+      name: "Кит локации №5"
+      amount: 1
+      icon: "kit-case"
+    premium:
+      id: "premium-22"
+      type: "location-kit"
+      name: "Кит локации №6"
+      amount: 1
+      icon: "kit-case"
+  "24":
+    free:
+      id: "free-24"
+      type: "eggs"
+      name: "Яйца"
+      amount: 5
+      icon: "egg"
+    premium:
+      id: "premium-24"
+      type: "eggs"
+      name: "Яйца"
+      amount: 10
+      icon: "egg"
+  "26":
+    free:
+      id: "free-26"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 6
+      icon: "fan-tickets"
+    premium:
+      id: "premium-26"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 15
+      icon: "fan-tickets"
+  "28":
+    free:
+      id: "free-28"
+      type: "kit-key"
+      name: "Ключ Kit Case"
+      amount: 2
+      icon: "kit-key"
+    premium:
+      id: "premium-28"
+      type: "kit-key"
+      name: "Ключ Kit Case"
+      amount: 4
+      icon: "kit-key"
+  "30":
+    free:
+      id: "free-30"
+      type: "donat-case"
+      name: "Donat Case"
+      amount: 1
+      icon: "donat-case"
+    premium:
+      id: "premium-30"
+      type: "donat-case"
+      name: "Donat Case"
+      amount: 2
+      icon: "donat-case"
+  "33":
+    free:
+      id: "free-33"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 7
+      icon: "fan-tickets"
+    premium:
+      id: "premium-33"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 15
+      icon: "fan-tickets"
+  "36":
+    free:
+      id: "free-36"
+      type: "location-kit"
+      name: "Кит локации №7"
+      amount: 1
+      icon: "kit-case"
+    premium:
+      id: "premium-36"
+      type: "location-kit"
+      name: "Кит локации №8"
+      amount: 1
+      icon: "kit-case"
+  "39":
+    free:
+      id: "free-39"
+      type: "eggs"
+      name: "Яйца"
+      amount: 7
+      icon: "egg"
+    premium:
+      id: "premium-39"
+      type: "eggs"
+      name: "Яйца"
+      amount: 14
+      icon: "egg"
+  "42":
+    free:
+      id: "free-42"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 8
+      icon: "fan-tickets"
+    premium:
+      id: "premium-42"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 15
+      icon: "fan-tickets"
+  "45":
+    free:
+      id: "free-45"
+      type: "kit-case"
+      name: "Kit Case"
+      amount: 1
+      icon: "kit-case"
+    premium:
+      id: "premium-45"
+      type: "location-kit"
+      name: "Кит локации №9"
+      amount: 1
+      icon: "kit-case"
+  "48":
+    free:
+      id: "free-48"
+      type: "health-elixir"
+      name: "Эликсир здоровья +2 HP"
+      amount: 1
+      icon: "health-elixir"
+    premium:
+      id: "premium-48"
+      type: "health-elixir"
+      name: "Эликсир здоровья +3 HP"
+      amount: 1
+      icon: "health-elixir"
+  "51":
+    free:
+      id: "free-51"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 7
+      icon: "fan-tickets"
+    premium:
+      id: "premium-51"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 20
+      icon: "fan-tickets"
+  "54":
+    free:
+      id: "free-54"
+      type: "fantiki-case"
+      name: "Fantiki Case"
+      amount: 1
+      icon: "fantiki-case"
+    premium:
+      id: "premium-54"
+      type: "bundle-54"
+      name: "Donat Case ×1 + Fantiki Case ×2"
+      amount: 1
+      icon: "donat-case"
+  "57":
+    free:
+      id: "free-57"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 8
+      icon: "fan-tickets"
+    premium:
+      id: "premium-57"
+      type: "fan-tickets"
+      name: "Фантики"
+      amount: 25
+      icon: "fan-tickets"
+  "60":
+    free:
+      id: "free-60"
+      type: "vip"
+      name: "VIP"
+      amount: 1
+      icon: "vip"
+    premium:
+      id: "premium-60"
+      type: "mvp"
+      name: "MVP"
+      amount: 1
+      icon: "mvp"

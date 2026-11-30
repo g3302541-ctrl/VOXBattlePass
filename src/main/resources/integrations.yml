@@ -1,0 +1,34 @@
+# ВНИМАНИЕ: серверные команды здесь намеренно пустые.
+# Архив, который был передан, содержит только resource pack — конфигов плагинов экономики,
+# кейсов, китов, доната и привилегий в нём нет. Не подставляй выдуманные команды.
+# После добавления точных команд выдачи заполните списки ниже.
+# Подстановки: %player%, %uuid%, %amount%, %level%, %track%, %reward_id%.
+
+rewards:
+  fan-tickets: []
+  eggs: []
+  kit-case: []
+  kit-key: []
+  location-kit: []
+  fantiki-case: []
+  donat-case: []
+  health-elixir: []
+  vip: []
+  mvp: []
+  bundle-54: []
+
+# Для награды уровня 54 Premium лучше задать две отдельные команды в reward-commands.premium-54:
+# первая выдаёт Donat Case x1, вторая — Fantiki Case x2.
+# Для kit локации и эликсиров можно задавать команды по конкретному ID награды:
+# reward-commands.free-5, reward-commands.premium-5, reward-commands.free-48 и т.д.
+reward-commands: {}
+
+# Покупка Premium не может автоматически списать валюту без API/команды магазина.
+# Рекомендованный безопасный сценарий: платёжный плагин после успешной оплаты
+# вызывает /bpm premium grant <player>. Сам плагин никогда не выдаёт Premium
+# только потому, что игрок нажал кнопку в GUI.
+premium-purchase:
+  # Необязательная команда запроса оплаты, выполняется от консоли при клике на цену Premium.
+  # Не выдаёт Premium: внешний магазин обязан подтвердить успешный платёж и вызвать /bpm premium grant <player>.
+  # Placeholders: %player%, %uuid%, %price%, %currency%.
+  request-command: ""

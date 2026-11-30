@@ -1,0 +1,15 @@
+name: VOXBattlePass
+version: 1.0.0
+main: ru.vox.battlepass.VOXBattlePassPlugin
+api-version: '1.21'
+authors: [VOX]
+description: 60-level seasonal Battle Pass for Purpur 1.21.4
+commands:
+  bpm:
+    description: Открыть VOX Battle Pass и управлять сезоном
+    usage: /bpm [stop|start|newseason|reload|status|xp|setlevel|premium]
+    aliases: [bp]
+permissions:
+  voxpass.admin:
+    description: Администрирование VOX Battle Pass
+    default: op
